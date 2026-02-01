@@ -1,0 +1,8 @@
+{
+  "name": "Mota Platform - Crew Operating System",
+  "description": "A centralized operating system for global VFX artists and crew. Manage profile, discovery, engagements, and financials.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
